@@ -1,0 +1,396 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apeksha — Portfolio</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="noise"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+<div class="nav-inner">
+
+<span class="nav-logo">
+<span class="sym">&#x276F;</span> apeksha<span class="cursor-blink">_</span>
+</span>
+
+<button class="hamburger" id="hamburger" aria-label="Toggle menu">
+<span></span>
+<span></span>
+<span></span>
+</button>
+
+<ul class="nav-links" id="nav-links">
+<li><a href="#about"><span class="ln">//</span> about</a></li>
+<li><a href="#skills"><span class="ln">//</span> skills</a></li>
+<li><a href="#projects"><span class="ln">//</span> projects</a></li>
+<li><a href="#contact"><span class="ln">//</span> contact</a></li>
+</ul>
+
+</div>
+</nav>
+
+
+<!-- HERO -->
+<section id="hero">
+
+<div class="hero-inner">
+
+<div class="cell">
+
+<div class="cell-bar">
+<div class="cell-controls">
+<span class="dot red"></span>
+<span class="dot yellow"></span>
+<span class="dot green"></span>
+</div>
+
+<span class="cell-label">portfolio.ipynb — kernel: Python 3.12</span>
+</div>
+
+
+<div class="cell-body">
+
+<div class="line-numbers">
+<span>1</span>
+<span>2</span>
+<span>3</span>
+<span>4</span>
+<span>5</span>
+<span>6</span>
+<span>7</span>
+<span>8</span>
+<span>9</span>
+<span>10</span>
+</div>
+
+
+<div class="code-content">
+
+<div class="code-line">
+<span class="kw">from</span>
+<span class="mod">developer</span>
+<span class="kw">import</span>
+<span class="cls">Portfolio</span>
+</div>
+
+<div class="code-line"></div>
+
+<div class="code-line">
+<span class="fn">me</span>
+<span class="op">=</span>
+<span class="cls">Portfolio</span><span class="pun">(</span>
+</div>
+
+<div class="code-line">
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="fn">name</span><span class="op">=</span><span class="str">"Apeksha"</span><span class="pun">,</span>
+</div>
+
+<div class="code-line">
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="fn">role</span><span class="op">=</span>
+<span class="str">"Python Developer | AI & Cybersecurity Learner"</span><span class="pun">,</span>
+</div>
+
+<div class="code-line">
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="fn">passion</span><span class="op">=</span>
+<span class="str">"Building intelligent systems"</span>
+</div>
+
+<div class="code-line">
+<span class="pun">)</span>
+</div>
+
+<div class="code-line"></div>
+
+<div class="code-line">
+<span class="fn">me</span><span class="pun">.</span>
+<span class="fn">execute</span><span class="pun">()</span>
+</div>
+
+</div>
+</div>
+
+
+<div class="cell-output">
+<span class="out-label">Out [1]:</span>
+<span class="out-text typing">
+'Portfolio initialized successfully.'
+</span>
+</div>
+
+</div>
+
+
+<div class="hero-cta">
+<a href="#projects" class="btn btn-primary">View Projects</a>
+<a href="#contact" class="btn btn-ghost">Get in Touch</a>
+</div>
+
+</div>
+
+
+<div class="badge b1">Python</div>
+<div class="badge b2">Django</div>
+<div class="badge b3">ML</div>
+<div class="badge b4">Security</div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about">
+
+<div class="section-inner">
+
+<div class="section-header">
+<span class="sec-num">01</span>
+<h2>About</h2>
+<div class="sec-line"></div>
+</div>
+
+<div class="about-grid">
+
+<div class="about-card code-card">
+
+<div class="code-card-header">
+<span class="file-icon">&#x1F4C4;</span>
+<span>about.md</span>
+</div>
+
+<div class="about-text">
+
+<p>
+Hi, I'm <strong>Apeksha</strong> — a Computer Science graduate transitioning into
+<span class="hl">AI</span>,
+<span class="hl">cybersecurity</span>,
+and
+<span class="hl">Python development</span>.
+</p>
+
+<p>
+I'm passionate about building intelligent systems and understanding how systems break so I can build them better.
+</p>
+
+<p>
+From machine learning models to Django applications, I enjoy building the entire pipeline from idea to deployment.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="about-stats">
+
+<div class="stat-card">
+<span class="stat-icon">&#x1F393;</span>
+<span class="stat-label">CS Graduate</span>
+</div>
+
+<div class="stat-card">
+<span class="stat-icon">&#x1F916;</span>
+<span class="stat-label">AI Enthusiast</span>
+</div>
+
+<div class="stat-card">
+<span class="stat-icon">&#x1F512;</span>
+<span class="stat-label">Cybersecurity</span>
+</div>
+
+<div class="stat-card">
+<span class="stat-icon">&#x1F40D;</span>
+<span class="stat-label">Pythonista</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills">
+
+<div class="section-inner">
+
+<div class="section-header">
+<span class="sec-num">02</span>
+<h2>Skills</h2>
+<div class="sec-line"></div>
+</div>
+
+<div class="terminal-block">
+
+<div class="terminal-top">
+<div class="cell-controls">
+<span class="dot red"></span>
+<span class="dot yellow"></span>
+<span class="dot green"></span>
+</div>
+<span class="terminal-title">~ skills.sh</span>
+</div>
+
+<div class="terminal-body">
+
+<div class="t-line"><span class="prompt">$</span> python --version</div>
+<div class="t-line out">Python 3.12.0</div>
+
+<div class="t-line"><span class="prompt">$</span> pip list | grep -E "django|sklearn|security"</div>
+<div class="t-line out">Django 5.0</div>
+<div class="t-line out">scikit-learn 1.4 (learning)</div>
+<div class="t-line out">cybersecurity-fundamentals ✓</div>
+
+<div class="t-line"><span class="prompt">$</span> which html css</div>
+<div class="t-line out">/usr/local/bin/html</div>
+<div class="t-line out">/usr/local/bin/css</div>
+
+</div>
+
+</div>
+
+
+<div class="skills-grid">
+
+<div class="skill-pill">
+<span class="skill-name"><span class="dot-skill py"></span>Python</span>
+<div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+</div>
+
+<div class="skill-pill">
+<span class="skill-name"><span class="dot-skill dj"></span>Django</span>
+<div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+</div>
+
+<div class="skill-pill">
+<span class="skill-name"><span class="dot-skill ml"></span>Machine Learning</span>
+<div class="skill-bar"><div class="skill-fill ml-fill" style="--w:55%"></div></div>
+</div>
+
+<div class="skill-pill">
+<span class="skill-name"><span class="dot-skill sec"></span>Cybersecurity</span>
+<div class="skill-bar"><div class="skill-fill sec-fill" style="--w:60%"></div></div>
+</div>
+
+<div class="skill-pill">
+<span class="skill-name"><span class="dot-skill web"></span>HTML & CSS</span>
+<div class="skill-bar"><div class="skill-fill web-fill" style="--w:80%"></div></div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects">
+
+<div class="section-inner">
+
+<div class="section-header">
+<span class="sec-num">03</span>
+<h2>Projects</h2>
+<div class="sec-line"></div>
+</div>
+
+<div class="projects-grid">
+
+<div class="project-card">
+
+<div class="project-card-header">
+
+<div class="cell-controls">
+<span class="dot red"></span>
+<span class="dot yellow"></span>
+<span class="dot green"></span>
+</div>
+
+<span class="proj-file">titanic_survival.ipynb</span>
+<span class="proj-tag">Full-Stack ML</span>
+
+</div>
+
+<div class="project-card-body">
+
+<h3 class="proj-title">Titanic Dataset Prediction</h3>
+
+<p class="proj-desc">
+A full machine learning pipeline built using the Titanic dataset.  
+Includes data preprocessing, feature engineering, model training and evaluation,
+and a Django interface for real-time prediction.
+</p>
+
+<div class="tech-stack">
+<span class="tech">Python</span>
+<span class="tech">Django</span>
+<span class="tech">pandas</span>
+<span class="tech">scikit-learn</span>
+<span class="tech">SQLite</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+
+<div class="section-inner">
+
+<div class="section-header">
+<span class="sec-num">04</span>
+<h2>Contact</h2>
+<div class="sec-line"></div>
+</div>
+
+<p class="contact-note">
+Open to internships, collaborations and roles in AI, cybersecurity and Python development.
+</p>
+
+<div class="contact-cta">
+<a href="mailto:apekshashenoy.1992@gmail.com" class="btn btn-primary">Send Email</a>
+<a href="https://github.com/" class="btn btn-ghost">GitHub Profile</a>
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<div class="footer-inner">
+<span class="footer-logo"><span class="sym">&#x276F;</span> apeksha</span>
+<span class="footer-note"><span class="cm"># Built with HTML, CSS & JavaScript</span></span>
+<span class="footer-copy">© 2025</span>
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
